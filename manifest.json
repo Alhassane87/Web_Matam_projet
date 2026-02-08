@@ -1,0 +1,25 @@
+{
+  "name": "GIS Web Matam",
+  "short_name": "Matam GIS",
+  "description": "Application SIG Interactive de la région de Matam, Sénégal",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "any",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect fill='%232563eb' width='192' height='192'/%3E%3Ccircle cx='96' cy='96' r='70' fill='none' stroke='white' stroke-width='4'/%3E%3Cellipse cx='96' cy='96' rx='30' ry='70' fill='none' stroke='white' stroke-width='3'/%3E%3Cline x1='26' y1='96' x2='166' y2='96' stroke='white' stroke-width='3'/%3E%3Cline x1='96' y1='26' x2='96' y2='166' stroke='white' stroke-width='3'/%3E%3Ccircle cx='96' cy='96' r='12' fill='%2310b981'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect fill='%232563eb' width='512' height='512'/%3E%3Ccircle cx='256' cy='256' r='200' fill='none' stroke='white' stroke-width='8'/%3E%3Cellipse cx='256' cy='256' rx='80' ry='200' fill='none' stroke='white' stroke-width='6'/%3E%3Cline x1='56' y1='256' x2='456' y2='256' stroke='white' stroke-width='6'/%3E%3Cline x1='256' y1='56' x2='256' y2='456' stroke='white' stroke-width='6'/%3E%3Ccircle cx='256' cy='256' r='30' fill='%2310b981'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
